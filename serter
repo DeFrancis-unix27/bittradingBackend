@@ -1,0 +1,1 @@
+ openssl rand -base64 32    ######## ========to generate a new secret key.=======##################

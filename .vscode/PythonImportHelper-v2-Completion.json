@@ -1,0 +1,1507 @@
+[
+    {
+        "label": "django.contrib.auth.models",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "django.contrib.auth.models",
+        "description": "django.contrib.auth.models",
+        "detail": "django.contrib.auth.models",
+        "documentation": {}
+    },
+    {
+        "label": "AbstractUser",
+        "importPath": "django.contrib.auth.models",
+        "description": "django.contrib.auth.models",
+        "isExtraImport": true,
+        "detail": "django.contrib.auth.models",
+        "documentation": {}
+    },
+    {
+        "label": "django.contrib.auth.validators",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "django.contrib.auth.validators",
+        "description": "django.contrib.auth.validators",
+        "detail": "django.contrib.auth.validators",
+        "documentation": {}
+    },
+    {
+        "label": "django.utils.timezone",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "django.utils.timezone",
+        "description": "django.utils.timezone",
+        "detail": "django.utils.timezone",
+        "documentation": {}
+    },
+    {
+        "label": "migrations",
+        "importPath": "django.db",
+        "description": "django.db",
+        "isExtraImport": true,
+        "detail": "django.db",
+        "documentation": {}
+    },
+    {
+        "label": "models",
+        "importPath": "django.db",
+        "description": "django.db",
+        "isExtraImport": true,
+        "detail": "django.db",
+        "documentation": {}
+    },
+    {
+        "label": "migrations",
+        "importPath": "django.db",
+        "description": "django.db",
+        "isExtraImport": true,
+        "detail": "django.db",
+        "documentation": {}
+    },
+    {
+        "label": "models",
+        "importPath": "django.db",
+        "description": "django.db",
+        "isExtraImport": true,
+        "detail": "django.db",
+        "documentation": {}
+    },
+    {
+        "label": "migrations",
+        "importPath": "django.db",
+        "description": "django.db",
+        "isExtraImport": true,
+        "detail": "django.db",
+        "documentation": {}
+    },
+    {
+        "label": "models",
+        "importPath": "django.db",
+        "description": "django.db",
+        "isExtraImport": true,
+        "detail": "django.db",
+        "documentation": {}
+    },
+    {
+        "label": "migrations",
+        "importPath": "django.db",
+        "description": "django.db",
+        "isExtraImport": true,
+        "detail": "django.db",
+        "documentation": {}
+    },
+    {
+        "label": "models",
+        "importPath": "django.db",
+        "description": "django.db",
+        "isExtraImport": true,
+        "detail": "django.db",
+        "documentation": {}
+    },
+    {
+        "label": "migrations",
+        "importPath": "django.db",
+        "description": "django.db",
+        "isExtraImport": true,
+        "detail": "django.db",
+        "documentation": {}
+    },
+    {
+        "label": "models",
+        "importPath": "django.db",
+        "description": "django.db",
+        "isExtraImport": true,
+        "detail": "django.db",
+        "documentation": {}
+    },
+    {
+        "label": "migrations",
+        "importPath": "django.db",
+        "description": "django.db",
+        "isExtraImport": true,
+        "detail": "django.db",
+        "documentation": {}
+    },
+    {
+        "label": "models",
+        "importPath": "django.db",
+        "description": "django.db",
+        "isExtraImport": true,
+        "detail": "django.db",
+        "documentation": {}
+    },
+    {
+        "label": "migrations",
+        "importPath": "django.db",
+        "description": "django.db",
+        "isExtraImport": true,
+        "detail": "django.db",
+        "documentation": {}
+    },
+    {
+        "label": "models",
+        "importPath": "django.db",
+        "description": "django.db",
+        "isExtraImport": true,
+        "detail": "django.db",
+        "documentation": {}
+    },
+    {
+        "label": "migrations",
+        "importPath": "django.db",
+        "description": "django.db",
+        "isExtraImport": true,
+        "detail": "django.db",
+        "documentation": {}
+    },
+    {
+        "label": "models",
+        "importPath": "django.db",
+        "description": "django.db",
+        "isExtraImport": true,
+        "detail": "django.db",
+        "documentation": {}
+    },
+    {
+        "label": "migrations",
+        "importPath": "django.db",
+        "description": "django.db",
+        "isExtraImport": true,
+        "detail": "django.db",
+        "documentation": {}
+    },
+    {
+        "label": "models",
+        "importPath": "django.db",
+        "description": "django.db",
+        "isExtraImport": true,
+        "detail": "django.db",
+        "documentation": {}
+    },
+    {
+        "label": "migrations",
+        "importPath": "django.db",
+        "description": "django.db",
+        "isExtraImport": true,
+        "detail": "django.db",
+        "documentation": {}
+    },
+    {
+        "label": "models",
+        "importPath": "django.db",
+        "description": "django.db",
+        "isExtraImport": true,
+        "detail": "django.db",
+        "documentation": {}
+    },
+    {
+        "label": "migrations",
+        "importPath": "django.db",
+        "description": "django.db",
+        "isExtraImport": true,
+        "detail": "django.db",
+        "documentation": {}
+    },
+    {
+        "label": "models",
+        "importPath": "django.db",
+        "description": "django.db",
+        "isExtraImport": true,
+        "detail": "django.db",
+        "documentation": {}
+    },
+    {
+        "label": "migrations",
+        "importPath": "django.db",
+        "description": "django.db",
+        "isExtraImport": true,
+        "detail": "django.db",
+        "documentation": {}
+    },
+    {
+        "label": "models",
+        "importPath": "django.db",
+        "description": "django.db",
+        "isExtraImport": true,
+        "detail": "django.db",
+        "documentation": {}
+    },
+    {
+        "label": "migrations",
+        "importPath": "django.db",
+        "description": "django.db",
+        "isExtraImport": true,
+        "detail": "django.db",
+        "documentation": {}
+    },
+    {
+        "label": "models",
+        "importPath": "django.db",
+        "description": "django.db",
+        "isExtraImport": true,
+        "detail": "django.db",
+        "documentation": {}
+    },
+    {
+        "label": "migrations",
+        "importPath": "django.db",
+        "description": "django.db",
+        "isExtraImport": true,
+        "detail": "django.db",
+        "documentation": {}
+    },
+    {
+        "label": "migrations",
+        "importPath": "django.db",
+        "description": "django.db",
+        "isExtraImport": true,
+        "detail": "django.db",
+        "documentation": {}
+    },
+    {
+        "label": "models",
+        "importPath": "django.db",
+        "description": "django.db",
+        "isExtraImport": true,
+        "detail": "django.db",
+        "documentation": {}
+    },
+    {
+        "label": "models",
+        "importPath": "django.db",
+        "description": "django.db",
+        "isExtraImport": true,
+        "detail": "django.db",
+        "documentation": {}
+    },
+    {
+        "label": "models",
+        "importPath": "django.db",
+        "description": "django.db",
+        "isExtraImport": true,
+        "detail": "django.db",
+        "documentation": {}
+    },
+    {
+        "label": "django.db.models.deletion",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "django.db.models.deletion",
+        "description": "django.db.models.deletion",
+        "detail": "django.db.models.deletion",
+        "documentation": {}
+    },
+    {
+        "label": "uuid",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "uuid",
+        "description": "uuid",
+        "detail": "uuid",
+        "documentation": {}
+    },
+    {
+        "label": "settings",
+        "importPath": "django.conf",
+        "description": "django.conf",
+        "isExtraImport": true,
+        "detail": "django.conf",
+        "documentation": {}
+    },
+    {
+        "label": "settings",
+        "importPath": "django.conf",
+        "description": "django.conf",
+        "isExtraImport": true,
+        "detail": "django.conf",
+        "documentation": {}
+    },
+    {
+        "label": "admin",
+        "importPath": "django.contrib",
+        "description": "django.contrib",
+        "isExtraImport": true,
+        "detail": "django.contrib",
+        "documentation": {}
+    },
+    {
+        "label": "admin",
+        "importPath": "django.contrib",
+        "description": "django.contrib",
+        "isExtraImport": true,
+        "detail": "django.contrib",
+        "documentation": {}
+    },
+    {
+        "label": "AppConfig",
+        "importPath": "django.apps",
+        "description": "django.apps",
+        "isExtraImport": true,
+        "detail": "django.apps",
+        "documentation": {}
+    },
+    {
+        "label": "timezone",
+        "importPath": "django.utils",
+        "description": "django.utils",
+        "isExtraImport": true,
+        "detail": "django.utils",
+        "documentation": {}
+    },
+    {
+        "label": "timezone",
+        "importPath": "django.utils",
+        "description": "django.utils",
+        "isExtraImport": true,
+        "detail": "django.utils",
+        "documentation": {}
+    },
+    {
+        "label": "timedelta",
+        "importPath": "datetime",
+        "description": "datetime",
+        "isExtraImport": true,
+        "detail": "datetime",
+        "documentation": {}
+    },
+    {
+        "label": "datetime",
+        "importPath": "datetime",
+        "description": "datetime",
+        "isExtraImport": true,
+        "detail": "datetime",
+        "documentation": {}
+    },
+    {
+        "label": "timedelta",
+        "importPath": "datetime",
+        "description": "datetime",
+        "isExtraImport": true,
+        "detail": "datetime",
+        "documentation": {}
+    },
+    {
+        "label": "Decimal",
+        "importPath": "decimal",
+        "description": "decimal",
+        "isExtraImport": true,
+        "detail": "decimal",
+        "documentation": {}
+    },
+    {
+        "label": "Decimal",
+        "importPath": "decimal",
+        "description": "decimal",
+        "isExtraImport": true,
+        "detail": "decimal",
+        "documentation": {}
+    },
+    {
+        "label": "rest_framework",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "rest_framework",
+        "description": "rest_framework",
+        "detail": "rest_framework",
+        "documentation": {}
+    },
+    {
+        "label": "serializers",
+        "importPath": "rest_framework",
+        "description": "rest_framework",
+        "isExtraImport": true,
+        "detail": "rest_framework",
+        "documentation": {}
+    },
+    {
+        "label": "status",
+        "importPath": "rest_framework",
+        "description": "rest_framework",
+        "isExtraImport": true,
+        "detail": "rest_framework",
+        "documentation": {}
+    },
+    {
+        "label": "generics",
+        "importPath": "rest_framework",
+        "description": "rest_framework",
+        "isExtraImport": true,
+        "detail": "rest_framework",
+        "documentation": {}
+    },
+    {
+        "label": "post_save",
+        "importPath": "django.db.models.signals",
+        "description": "django.db.models.signals",
+        "isExtraImport": true,
+        "detail": "django.db.models.signals",
+        "documentation": {}
+    },
+    {
+        "label": "receiver",
+        "importPath": "django.dispatch",
+        "description": "django.dispatch",
+        "isExtraImport": true,
+        "detail": "django.dispatch",
+        "documentation": {}
+    },
+    {
+        "label": "TestCase",
+        "importPath": "django.test",
+        "description": "django.test",
+        "isExtraImport": true,
+        "detail": "django.test",
+        "documentation": {}
+    },
+    {
+        "label": "path",
+        "importPath": "django.urls",
+        "description": "django.urls",
+        "isExtraImport": true,
+        "detail": "django.urls",
+        "documentation": {}
+    },
+    {
+        "label": "path",
+        "importPath": "django.urls",
+        "description": "django.urls",
+        "isExtraImport": true,
+        "detail": "django.urls",
+        "documentation": {}
+    },
+    {
+        "label": "include",
+        "importPath": "django.urls",
+        "description": "django.urls",
+        "isExtraImport": true,
+        "detail": "django.urls",
+        "documentation": {}
+    },
+    {
+        "label": "TokenVerifyView",
+        "importPath": "rest_framework_simplejwt.views",
+        "description": "rest_framework_simplejwt.views",
+        "isExtraImport": true,
+        "detail": "rest_framework_simplejwt.views",
+        "documentation": {}
+    },
+    {
+        "label": "TokenObtainPairView",
+        "importPath": "rest_framework_simplejwt.views",
+        "description": "rest_framework_simplejwt.views",
+        "isExtraImport": true,
+        "detail": "rest_framework_simplejwt.views",
+        "documentation": {}
+    },
+    {
+        "label": "TokenObtainPairView",
+        "importPath": "rest_framework_simplejwt.views",
+        "description": "rest_framework_simplejwt.views",
+        "isExtraImport": true,
+        "detail": "rest_framework_simplejwt.views",
+        "documentation": {}
+    },
+    {
+        "label": "TokenRefreshView",
+        "importPath": "rest_framework_simplejwt.views",
+        "description": "rest_framework_simplejwt.views",
+        "isExtraImport": true,
+        "detail": "rest_framework_simplejwt.views",
+        "documentation": {}
+    },
+    {
+        "label": "render",
+        "importPath": "django.shortcuts",
+        "description": "django.shortcuts",
+        "isExtraImport": true,
+        "detail": "django.shortcuts",
+        "documentation": {}
+    },
+    {
+        "label": "authenticate",
+        "importPath": "django.contrib.auth",
+        "description": "django.contrib.auth",
+        "isExtraImport": true,
+        "detail": "django.contrib.auth",
+        "documentation": {}
+    },
+    {
+        "label": "get_user_model",
+        "importPath": "django.contrib.auth",
+        "description": "django.contrib.auth",
+        "isExtraImport": true,
+        "detail": "django.contrib.auth",
+        "documentation": {}
+    },
+    {
+        "label": "APIView",
+        "importPath": "rest_framework.views",
+        "description": "rest_framework.views",
+        "isExtraImport": true,
+        "detail": "rest_framework.views",
+        "documentation": {}
+    },
+    {
+        "label": "Response",
+        "importPath": "rest_framework.response",
+        "description": "rest_framework.response",
+        "isExtraImport": true,
+        "detail": "rest_framework.response",
+        "documentation": {}
+    },
+    {
+        "label": "api_view",
+        "importPath": "rest_framework.decorators",
+        "description": "rest_framework.decorators",
+        "isExtraImport": true,
+        "detail": "rest_framework.decorators",
+        "documentation": {}
+    },
+    {
+        "label": "permission_classes",
+        "importPath": "rest_framework.decorators",
+        "description": "rest_framework.decorators",
+        "isExtraImport": true,
+        "detail": "rest_framework.decorators",
+        "documentation": {}
+    },
+    {
+        "label": "IsAuthenticated",
+        "importPath": "rest_framework.permissions",
+        "description": "rest_framework.permissions",
+        "isExtraImport": true,
+        "detail": "rest_framework.permissions",
+        "documentation": {}
+    },
+    {
+        "label": "RefreshToken",
+        "importPath": "rest_framework_simplejwt.tokens",
+        "description": "rest_framework_simplejwt.tokens",
+        "isExtraImport": true,
+        "detail": "rest_framework_simplejwt.tokens",
+        "documentation": {}
+    },
+    {
+        "label": "TokenError",
+        "importPath": "rest_framework_simplejwt.tokens",
+        "description": "rest_framework_simplejwt.tokens",
+        "isExtraImport": true,
+        "detail": "rest_framework_simplejwt.tokens",
+        "documentation": {}
+    },
+    {
+        "label": "Sum",
+        "importPath": "django.db.models",
+        "description": "django.db.models",
+        "isExtraImport": true,
+        "detail": "django.db.models",
+        "documentation": {}
+    },
+    {
+        "label": "F",
+        "importPath": "django.db.models",
+        "description": "django.db.models",
+        "isExtraImport": true,
+        "detail": "django.db.models",
+        "documentation": {}
+    },
+    {
+        "label": "FloatField",
+        "importPath": "django.db.models",
+        "description": "django.db.models",
+        "isExtraImport": true,
+        "detail": "django.db.models",
+        "documentation": {}
+    },
+    {
+        "label": "DecimalField",
+        "importPath": "django.db.models",
+        "description": "django.db.models",
+        "isExtraImport": true,
+        "detail": "django.db.models",
+        "documentation": {}
+    },
+    {
+        "label": "ExpressionWrapper",
+        "importPath": "django.db.models",
+        "description": "django.db.models",
+        "isExtraImport": true,
+        "detail": "django.db.models",
+        "documentation": {}
+    },
+    {
+        "label": "TruncMonth",
+        "importPath": "django.db.models.functions",
+        "description": "django.db.models.functions",
+        "isExtraImport": true,
+        "detail": "django.db.models.functions",
+        "documentation": {}
+    },
+    {
+        "label": "TruncDate",
+        "importPath": "django.db.models.functions",
+        "description": "django.db.models.functions",
+        "isExtraImport": true,
+        "detail": "django.db.models.functions",
+        "documentation": {}
+    },
+    {
+        "label": "TruncDay",
+        "importPath": "django.db.models.functions",
+        "description": "django.db.models.functions",
+        "isExtraImport": true,
+        "detail": "django.db.models.functions",
+        "documentation": {}
+    },
+    {
+        "label": "JsonResponse",
+        "importPath": "django.http",
+        "description": "django.http",
+        "isExtraImport": true,
+        "detail": "django.http",
+        "documentation": {}
+    },
+    {
+        "label": "os",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "os",
+        "description": "os",
+        "detail": "os",
+        "documentation": {}
+    },
+    {
+        "label": "get_asgi_application",
+        "importPath": "django.core.asgi",
+        "description": "django.core.asgi",
+        "isExtraImport": true,
+        "detail": "django.core.asgi",
+        "documentation": {}
+    },
+    {
+        "label": "Path",
+        "importPath": "pathlib",
+        "description": "pathlib",
+        "isExtraImport": true,
+        "detail": "pathlib",
+        "documentation": {}
+    },
+    {
+        "label": "get_wsgi_application",
+        "importPath": "django.core.wsgi",
+        "description": "django.core.wsgi",
+        "isExtraImport": true,
+        "detail": "django.core.wsgi",
+        "documentation": {}
+    },
+    {
+        "label": "sys",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "sys",
+        "description": "sys",
+        "detail": "sys",
+        "documentation": {}
+    },
+    {
+        "label": "Migration",
+        "kind": 6,
+        "importPath": "Bittrading.migrations.0001_initial",
+        "description": "Bittrading.migrations.0001_initial",
+        "peekOfCode": "class Migration(migrations.Migration):\n    initial = True\n    dependencies = [\n        ('auth', '0012_alter_user_first_name_max_length'),\n    ]\n    operations = [\n        migrations.CreateModel(\n            name='CustomerUser',\n            fields=[\n                ('id', models.BigAutoField(auto_created=True, primary_key=True, serialize=False, verbose_name='ID')),",
+        "detail": "Bittrading.migrations.0001_initial",
+        "documentation": {}
+    },
+    {
+        "label": "Migration",
+        "kind": 6,
+        "importPath": "Bittrading.migrations.0002_customeruser_firstname_customeruser_lastname",
+        "description": "Bittrading.migrations.0002_customeruser_firstname_customeruser_lastname",
+        "peekOfCode": "class Migration(migrations.Migration):\n    dependencies = [\n        ('Bittrading', '0001_initial'),\n    ]\n    operations = [\n        migrations.AddField(\n            model_name='customeruser',\n            name='firstname',\n            field=models.CharField(blank=True, max_length=20, null=True),\n        ),",
+        "detail": "Bittrading.migrations.0002_customeruser_firstname_customeruser_lastname",
+        "documentation": {}
+    },
+    {
+        "label": "Migration",
+        "kind": 6,
+        "importPath": "Bittrading.migrations.0003_dashboardstat",
+        "description": "Bittrading.migrations.0003_dashboardstat",
+        "peekOfCode": "class Migration(migrations.Migration):\n    dependencies = [\n        ('Bittrading', '0002_customeruser_firstname_customeruser_lastname'),\n    ]\n    operations = [\n        migrations.CreateModel(\n            name='DashboardStat',\n            fields=[\n                ('id', models.BigAutoField(auto_created=True, primary_key=True, serialize=False, verbose_name='ID')),\n                ('balance', models.DecimalField(decimal_places=2, default=0, max_digits=12)),",
+        "detail": "Bittrading.migrations.0003_dashboardstat",
+        "documentation": {}
+    },
+    {
+        "label": "Migration",
+        "kind": 6,
+        "importPath": "Bittrading.migrations.0004_rename_deposits_dashboardstat_total_deposits_and_more",
+        "description": "Bittrading.migrations.0004_rename_deposits_dashboardstat_total_deposits_and_more",
+        "peekOfCode": "class Migration(migrations.Migration):\n    dependencies = [\n        ('Bittrading', '0003_dashboardstat'),\n    ]\n    operations = [\n        migrations.RenameField(\n            model_name='dashboardstat',\n            old_name='deposits',\n            new_name='total_deposits',\n        ),",
+        "detail": "Bittrading.migrations.0004_rename_deposits_dashboardstat_total_deposits_and_more",
+        "documentation": {}
+    },
+    {
+        "label": "Migration",
+        "kind": 6,
+        "importPath": "Bittrading.migrations.0005_alter_investments_roi",
+        "description": "Bittrading.migrations.0005_alter_investments_roi",
+        "peekOfCode": "class Migration(migrations.Migration):\n    dependencies = [\n        ('Bittrading', '0004_rename_deposits_dashboardstat_total_deposits_and_more'),\n    ]\n    operations = [\n        migrations.AlterField(\n            model_name='investments',\n            name='roi',\n            field=models.DecimalField(blank=True, decimal_places=2, help_text='ROI precentage', max_digits=5, null=True),\n        ),",
+        "detail": "Bittrading.migrations.0005_alter_investments_roi",
+        "documentation": {}
+    },
+    {
+        "label": "Migration",
+        "kind": 6,
+        "importPath": "Bittrading.migrations.0006_investmentplan_remove_investments_enddate_and_more",
+        "description": "Bittrading.migrations.0006_investmentplan_remove_investments_enddate_and_more",
+        "peekOfCode": "class Migration(migrations.Migration):\n    dependencies = [\n        ('Bittrading', '0005_alter_investments_roi'),\n    ]\n    operations = [\n        migrations.CreateModel(\n            name='InvestmentPlan',\n            fields=[\n                ('id', models.BigAutoField(auto_created=True, primary_key=True, serialize=False, verbose_name='ID')),\n                ('name', models.CharField(choices=[('SILVER', 'Silver'), ('GOLD', 'Gold'), ('FOREX', 'Forex'), ('COMPANY_SHARE', 'Company Shares'), ('REAL_ESTATE', 'Real Estate')], max_length=50, unique=True)),",
+        "detail": "Bittrading.migrations.0006_investmentplan_remove_investments_enddate_and_more",
+        "documentation": {}
+    },
+    {
+        "label": "Migration",
+        "kind": 6,
+        "importPath": "Bittrading.migrations.0007_alter_investments_plan",
+        "description": "Bittrading.migrations.0007_alter_investments_plan",
+        "peekOfCode": "class Migration(migrations.Migration):\n    dependencies = [\n        ('Bittrading', '0006_investmentplan_remove_investments_enddate_and_more'),\n    ]\n    operations = [\n        migrations.AlterField(\n            model_name='investments',\n            name='plan',\n            field=models.ForeignKey(default=1, on_delete=django.db.models.deletion.CASCADE, related_name='investments', to='Bittrading.investmentplan'),\n        ),",
+        "detail": "Bittrading.migrations.0007_alter_investments_plan",
+        "documentation": {}
+    },
+    {
+        "label": "Migration",
+        "kind": 6,
+        "importPath": "Bittrading.migrations.0008_alter_investments_plan",
+        "description": "Bittrading.migrations.0008_alter_investments_plan",
+        "peekOfCode": "class Migration(migrations.Migration):\n    dependencies = [\n        ('Bittrading', '0007_alter_investments_plan'),\n    ]\n    operations = [\n        migrations.AlterField(\n            model_name='investments',\n            name='plan',\n            field=models.ForeignKey(default=2, on_delete=django.db.models.deletion.CASCADE, related_name='investments', to='Bittrading.investmentplan'),\n        ),",
+        "detail": "Bittrading.migrations.0008_alter_investments_plan",
+        "documentation": {}
+    },
+    {
+        "label": "Migration",
+        "kind": 6,
+        "importPath": "Bittrading.migrations.0009_alter_investments_profit_alter_investments_roi",
+        "description": "Bittrading.migrations.0009_alter_investments_profit_alter_investments_roi",
+        "peekOfCode": "class Migration(migrations.Migration):\n    dependencies = [\n        ('Bittrading', '0008_alter_investments_plan'),\n    ]\n    operations = [\n        migrations.AlterField(\n            model_name='investments',\n            name='profit',\n            field=models.DecimalField(decimal_places=2, default=0, editable=False, max_digits=12),\n        ),",
+        "detail": "Bittrading.migrations.0009_alter_investments_profit_alter_investments_roi",
+        "documentation": {}
+    },
+    {
+        "label": "Migration",
+        "kind": 6,
+        "importPath": "Bittrading.migrations.0010_alter_investments_end_date",
+        "description": "Bittrading.migrations.0010_alter_investments_end_date",
+        "peekOfCode": "class Migration(migrations.Migration):\n    dependencies = [\n        ('Bittrading', '0009_alter_investments_profit_alter_investments_roi'),\n    ]\n    operations = [\n        migrations.AlterField(\n            model_name='investments',\n            name='end_date',\n            field=models.DateTimeField(blank=True, editable=False, null=True),\n        ),",
+        "detail": "Bittrading.migrations.0010_alter_investments_end_date",
+        "documentation": {}
+    },
+    {
+        "label": "Migration",
+        "kind": 6,
+        "importPath": "Bittrading.migrations.0011_alter_investments_start_date",
+        "description": "Bittrading.migrations.0011_alter_investments_start_date",
+        "peekOfCode": "class Migration(migrations.Migration):\n    dependencies = [\n        ('Bittrading', '0010_alter_investments_end_date'),\n    ]\n    operations = [\n        migrations.AlterField(\n            model_name='investments',\n            name='start_date',\n            field=models.DateTimeField(default=django.utils.timezone.now),\n        ),",
+        "detail": "Bittrading.migrations.0011_alter_investments_start_date",
+        "documentation": {}
+    },
+    {
+        "label": "Migration",
+        "kind": 6,
+        "importPath": "Bittrading.migrations.0012_dashboardstat_avaliable_balance",
+        "description": "Bittrading.migrations.0012_dashboardstat_avaliable_balance",
+        "peekOfCode": "class Migration(migrations.Migration):\n    dependencies = [\n        ('Bittrading', '0011_alter_investments_start_date'),\n    ]\n    operations = [\n        migrations.AddField(\n            model_name='dashboardstat',\n            name='avaliable_balance',\n            field=models.DecimalField(decimal_places=2, default=0, max_digits=12),\n        ),",
+        "detail": "Bittrading.migrations.0012_dashboardstat_avaliable_balance",
+        "documentation": {}
+    },
+    {
+        "label": "Migration",
+        "kind": 6,
+        "importPath": "Bittrading.migrations.0013_remove_deposit_reference_deposit_reference_id",
+        "description": "Bittrading.migrations.0013_remove_deposit_reference_deposit_reference_id",
+        "peekOfCode": "class Migration(migrations.Migration):\n    dependencies = [\n        ('Bittrading', '0012_dashboardstat_avaliable_balance'),\n    ]\n    operations = [\n        migrations.RemoveField(\n            model_name='deposit',\n            name='reference',\n        ),\n        migrations.AddField(",
+        "detail": "Bittrading.migrations.0013_remove_deposit_reference_deposit_reference_id",
+        "documentation": {}
+    },
+    {
+        "label": "Migration",
+        "kind": 6,
+        "importPath": "Bittrading.migrations.0014_rename_reference_id_deposit_reference",
+        "description": "Bittrading.migrations.0014_rename_reference_id_deposit_reference",
+        "peekOfCode": "class Migration(migrations.Migration):\n    dependencies = [\n        ('Bittrading', '0013_remove_deposit_reference_deposit_reference_id'),\n    ]\n    operations = [\n        migrations.RenameField(\n            model_name='deposit',\n            old_name='reference_id',\n            new_name='reference',\n        ),",
+        "detail": "Bittrading.migrations.0014_rename_reference_id_deposit_reference",
+        "documentation": {}
+    },
+    {
+        "label": "Migration",
+        "kind": 6,
+        "importPath": "Bittrading.migrations.0015_withdrawal_reference_id_withdrawal_wallet_address",
+        "description": "Bittrading.migrations.0015_withdrawal_reference_id_withdrawal_wallet_address",
+        "peekOfCode": "class Migration(migrations.Migration):\n    dependencies = [\n        ('Bittrading', '0014_rename_reference_id_deposit_reference'),\n    ]\n    operations = [\n        migrations.AddField(\n            model_name='withdrawal',\n            name='reference_id',\n            field=models.CharField(blank=True, max_length=50, null=True, unique=True),\n        ),",
+        "detail": "Bittrading.migrations.0015_withdrawal_reference_id_withdrawal_wallet_address",
+        "documentation": {}
+    },
+    {
+        "label": "CustomerUserAdmin",
+        "kind": 6,
+        "importPath": "Bittrading.admin",
+        "description": "Bittrading.admin",
+        "peekOfCode": "class CustomerUserAdmin(admin.ModelAdmin):\n    list_display = (\"username\", \"email\", \"phone\", \"is_staff\", \"is_active\")\n    search_fields = (\"username\", \"email\", \"phone\")\n    list_filter = (\"is_staff\", \"is_active\")\n@admin.register(DashboardStat)\nclass DashboardStatAdmin(admin.ModelAdmin):\n    list_display = (\"user\", \"balance\", \"updated_at\")\n    search_fields = (\"user__username\", \"user__email\")\n    list_filter = (\"updated_at\",)\n@admin.register(Investments)",
+        "detail": "Bittrading.admin",
+        "documentation": {}
+    },
+    {
+        "label": "DashboardStatAdmin",
+        "kind": 6,
+        "importPath": "Bittrading.admin",
+        "description": "Bittrading.admin",
+        "peekOfCode": "class DashboardStatAdmin(admin.ModelAdmin):\n    list_display = (\"user\", \"balance\", \"updated_at\")\n    search_fields = (\"user__username\", \"user__email\")\n    list_filter = (\"updated_at\",)\n@admin.register(Investments)\nclass InvestmentsAdmin(admin.ModelAdmin):\n    list_display = (\"user\", \"plan\", \"amount\", \"status\")\n    search_fields = (\"user__username\", \"plan\")\n    list_filter = (\"status\", \"start_date\")\n@admin.register(Deposit)",
+        "detail": "Bittrading.admin",
+        "documentation": {}
+    },
+    {
+        "label": "InvestmentsAdmin",
+        "kind": 6,
+        "importPath": "Bittrading.admin",
+        "description": "Bittrading.admin",
+        "peekOfCode": "class InvestmentsAdmin(admin.ModelAdmin):\n    list_display = (\"user\", \"plan\", \"amount\", \"status\")\n    search_fields = (\"user__username\", \"plan\")\n    list_filter = (\"status\", \"start_date\")\n@admin.register(Deposit)\nclass DepositAdmin(admin.ModelAdmin):\n    list_display = (\"user\", \"amount\", \"status\")\n    search_fields = (\"user__username\",)\n    list_filter = (\"status\", \"created_at\")\n@admin.register(Withdrawal)",
+        "detail": "Bittrading.admin",
+        "documentation": {}
+    },
+    {
+        "label": "DepositAdmin",
+        "kind": 6,
+        "importPath": "Bittrading.admin",
+        "description": "Bittrading.admin",
+        "peekOfCode": "class DepositAdmin(admin.ModelAdmin):\n    list_display = (\"user\", \"amount\", \"status\")\n    search_fields = (\"user__username\",)\n    list_filter = (\"status\", \"created_at\")\n@admin.register(Withdrawal)\nclass WithdrawalAdmin(admin.ModelAdmin):\n    list_display = (\"user\", \"amount\", \"status\")\n    search_fields = (\"user__username\",)\n    list_filter = (\"status\", \"created_at\")\n@admin.register(Referral)",
+        "detail": "Bittrading.admin",
+        "documentation": {}
+    },
+    {
+        "label": "WithdrawalAdmin",
+        "kind": 6,
+        "importPath": "Bittrading.admin",
+        "description": "Bittrading.admin",
+        "peekOfCode": "class WithdrawalAdmin(admin.ModelAdmin):\n    list_display = (\"user\", \"amount\", \"status\")\n    search_fields = (\"user__username\",)\n    list_filter = (\"status\", \"created_at\")\n@admin.register(Referral)\nclass ReferralAdmin(admin.ModelAdmin):\n    list_display = (\"referrer\", \"referred\", \"bonus_amount\")\n    search_fields = (\"referrer__username\", \"referred__username\")\n    list_filter = (\"created_at\",)\n@admin.register(Earning)",
+        "detail": "Bittrading.admin",
+        "documentation": {}
+    },
+    {
+        "label": "ReferralAdmin",
+        "kind": 6,
+        "importPath": "Bittrading.admin",
+        "description": "Bittrading.admin",
+        "peekOfCode": "class ReferralAdmin(admin.ModelAdmin):\n    list_display = (\"referrer\", \"referred\", \"bonus_amount\")\n    search_fields = (\"referrer__username\", \"referred__username\")\n    list_filter = (\"created_at\",)\n@admin.register(Earning)\nclass EarningAdmin(admin.ModelAdmin):\n    list_display = (\"user\", \"total_earning\", \"last_updated\")\n    search_fields = (\"user__username\",)\n    list_filter = (\"last_updated\",)\n@admin.register(InvestmentPlan)",
+        "detail": "Bittrading.admin",
+        "documentation": {}
+    },
+    {
+        "label": "EarningAdmin",
+        "kind": 6,
+        "importPath": "Bittrading.admin",
+        "description": "Bittrading.admin",
+        "peekOfCode": "class EarningAdmin(admin.ModelAdmin):\n    list_display = (\"user\", \"total_earning\", \"last_updated\")\n    search_fields = (\"user__username\",)\n    list_filter = (\"last_updated\",)\n@admin.register(InvestmentPlan)\nclass InvestmentPlanAdmin(admin.ModelAdmin):\n    list_display = (\"name\", \"roi\", \"min_amount\", \"max_amount\", \"duration_days\")\n    search_fields = (\"name\",)\n    list_filter = (\"duration_days\",)\n@admin.register(TransactionLogs)",
+        "detail": "Bittrading.admin",
+        "documentation": {}
+    },
+    {
+        "label": "InvestmentPlanAdmin",
+        "kind": 6,
+        "importPath": "Bittrading.admin",
+        "description": "Bittrading.admin",
+        "peekOfCode": "class InvestmentPlanAdmin(admin.ModelAdmin):\n    list_display = (\"name\", \"roi\", \"min_amount\", \"max_amount\", \"duration_days\")\n    search_fields = (\"name\",)\n    list_filter = (\"duration_days\",)\n@admin.register(TransactionLogs)\nclass TransactionLogAdmin(admin.ModelAdmin):\n    list_display = [\"id\", \"transaction_type\", \"reference_id\", \"amount\", \"status\", \"created_at\"]\n    list_filter = [\"id\", \"transaction_type\", \"reference_id\", \"status\" ]",
+        "detail": "Bittrading.admin",
+        "documentation": {}
+    },
+    {
+        "label": "TransactionLogAdmin",
+        "kind": 6,
+        "importPath": "Bittrading.admin",
+        "description": "Bittrading.admin",
+        "peekOfCode": "class TransactionLogAdmin(admin.ModelAdmin):\n    list_display = [\"id\", \"transaction_type\", \"reference_id\", \"amount\", \"status\", \"created_at\"]\n    list_filter = [\"id\", \"transaction_type\", \"reference_id\", \"status\" ]",
+        "detail": "Bittrading.admin",
+        "documentation": {}
+    },
+    {
+        "label": "BittradingConfig",
+        "kind": 6,
+        "importPath": "Bittrading.apps",
+        "description": "Bittrading.apps",
+        "peekOfCode": "class BittradingConfig(AppConfig):\n    default_auto_field = 'django.db.models.BigAutoField'\n    name = 'Bittrading'\n    def ready(self):\n        import Bittrading.signals",
+        "detail": "Bittrading.apps",
+        "documentation": {}
+    },
+    {
+        "label": "CustomerUser",
+        "kind": 6,
+        "importPath": "Bittrading.models",
+        "description": "Bittrading.models",
+        "peekOfCode": "class CustomerUser(AbstractUser):\n    firstname = models.CharField(max_length=20, blank=True, null=True)\n    lastname = models.CharField(max_length=20, blank=True, null=True)\n    phone = models.CharField(max_length=20)\n    def __str__(self):\n        return self.username\n# models.py\nclass InvestmentPlan(models.Model):\n    PLAN_CHOICES = [\n        (\"SILVER\", \"Silver\"),",
+        "detail": "Bittrading.models",
+        "documentation": {}
+    },
+    {
+        "label": "InvestmentPlan",
+        "kind": 6,
+        "importPath": "Bittrading.models",
+        "description": "Bittrading.models",
+        "peekOfCode": "class InvestmentPlan(models.Model):\n    PLAN_CHOICES = [\n        (\"SILVER\", \"Silver\"),\n        (\"GOLD\", \"Gold\"),\n        (\"FOREX\", \"Forex\"),\n        (\"COMPANY_SHARE\", \"Company Shares\"),\n        (\"REAL_ESTATE\", \"Real Estate\"),\n    ]\n    name = models.CharField(max_length=50, choices=PLAN_CHOICES, unique=True)\n    roi = models.DecimalField(max_digits=5, decimal_places=2)  # e.g., 20.00 for 20%",
+        "detail": "Bittrading.models",
+        "documentation": {}
+    },
+    {
+        "label": "Investments",
+        "kind": 6,
+        "importPath": "Bittrading.models",
+        "description": "Bittrading.models",
+        "peekOfCode": "class Investments(models.Model):\n    user = models.ForeignKey(CustomerUser, on_delete=models.CASCADE)\n    plan = models.ForeignKey(\n        InvestmentPlan,\n        on_delete=models.CASCADE,\n        related_name=\"investments\",\n        default=2,\n    )\n    amount = models.DecimalField(max_digits=12, decimal_places=2)\n    roi = models.DecimalField(",
+        "detail": "Bittrading.models",
+        "documentation": {}
+    },
+    {
+        "label": "Deposit",
+        "kind": 6,
+        "importPath": "Bittrading.models",
+        "description": "Bittrading.models",
+        "peekOfCode": "class Deposit(models.Model):\n    STATUS_DETAIL = [\n        (\"PENDING\", \"Pending\"),\n        (\"APPROVED\", \"Approved\"),\n        (\"FAILED\", \"Failed\"),\n    ]\n    user = models.ForeignKey(CustomerUser, on_delete=models.CASCADE)\n    amount = models.DecimalField(max_digits=200, decimal_places=2, default=0)\n    method = models.CharField(\n        max_length=500,",
+        "detail": "Bittrading.models",
+        "documentation": {}
+    },
+    {
+        "label": "Withdrawal",
+        "kind": 6,
+        "importPath": "Bittrading.models",
+        "description": "Bittrading.models",
+        "peekOfCode": "class Withdrawal(models.Model):\n    STATUS_DETAIL = [\n        (\"PENDING\", \"Pending\"),\n        (\"APPROVED\", \"Approved\"),\n        (\"FAILED\", \"Failed\"),\n    ]\n    user = models.ForeignKey(CustomerUser, on_delete=models.CASCADE)\n    amount = models.DecimalField(max_digits=12, decimal_places=2, default=0)\n    method = models.CharField(\n        max_length=500,",
+        "detail": "Bittrading.models",
+        "documentation": {}
+    },
+    {
+        "label": "Transfer",
+        "kind": 6,
+        "importPath": "Bittrading.models",
+        "description": "Bittrading.models",
+        "peekOfCode": "class Transfer(models.Model):\n    sender = models.ForeignKey(\n        CustomerUser, on_delete=models.CASCADE, related_name=\"sent_transfer\"\n    )\n    receiver = models.ForeignKey(\n        CustomerUser, on_delete=models.CASCADE, related_name=\"receiver_transfer\"\n    )\n    amount = models.DecimalField(max_digits=12, decimal_places=2, default=0)\n    created_at = models.DateTimeField(auto_now_add=True)\n    def __str__(self):",
+        "detail": "Bittrading.models",
+        "documentation": {}
+    },
+    {
+        "label": "InterestLog",
+        "kind": 6,
+        "importPath": "Bittrading.models",
+        "description": "Bittrading.models",
+        "peekOfCode": "class InterestLog(models.Model):\n    user = models.ForeignKey(CustomerUser, on_delete=models.CASCADE)\n    investments = models.ForeignKey(Investments, on_delete=models.CASCADE)\n    amount = models.DecimalField(max_digits=12, decimal_places=2, default=0)\n    created_at = models.DateTimeField(auto_now_add=True)\n    def __str__(self):\n        return f\"Interest for {self.user.username} -- {self.amount}\"\nclass TransactionLogs(models.Model):\n    TRANSACTION_TYPE = [\n        (\"DEPOSIT\", \"Deposit\"),",
+        "detail": "Bittrading.models",
+        "documentation": {}
+    },
+    {
+        "label": "TransactionLogs",
+        "kind": 6,
+        "importPath": "Bittrading.models",
+        "description": "Bittrading.models",
+        "peekOfCode": "class TransactionLogs(models.Model):\n    TRANSACTION_TYPE = [\n        (\"DEPOSIT\", \"Deposit\"),\n        (\"WITHDRAWAL\", \"Withdrawal\"),\n        (\"TRANSFER\", \"Transfer\"),\n        (\"INVESTMENT\", \"Investment\"),\n        (\"INTEREST\", \"Interest\"),\n        (\"REFERRAL\", \"Referral\"),\n    ]\n    STATUS_DETAIL = [",
+        "detail": "Bittrading.models",
+        "documentation": {}
+    },
+    {
+        "label": "Referral",
+        "kind": 6,
+        "importPath": "Bittrading.models",
+        "description": "Bittrading.models",
+        "peekOfCode": "class Referral(models.Model):\n    referrer = models.ForeignKey(\n        CustomerUser, on_delete=models.CASCADE, related_name=\"referrer\"\n    )\n    referred = models.ForeignKey(\n        CustomerUser, on_delete=models.CASCADE, related_name=\"referred_user\"\n    )\n    bonus_amount = models.DecimalField(max_digits=12, decimal_places=2, default=0)\n    created_at = models.DateTimeField(auto_now_add=True)\n    def __str__(self):",
+        "detail": "Bittrading.models",
+        "documentation": {}
+    },
+    {
+        "label": "Earning",
+        "kind": 6,
+        "importPath": "Bittrading.models",
+        "description": "Bittrading.models",
+        "peekOfCode": "class Earning(models.Model):\n    user = models.ForeignKey(CustomerUser, on_delete=models.CASCADE)\n    total_earning = models.DecimalField(max_digits=12, decimal_places=2, default=0)\n    last_updated = models.DateTimeField(auto_now_add=True)\n# dashboard/models.py\nclass DashboardStat(models.Model):\n    user = models.OneToOneField(CustomerUser, on_delete=models.CASCADE, default=1)\n    balance = models.DecimalField(max_digits=12, decimal_places=2, default=0)\n    avaliable_balance = models.DecimalField(max_digits=12, decimal_places=2, default=0)\n    total_investments = models.DecimalField(max_digits=12, decimal_places=2, default=0)",
+        "detail": "Bittrading.models",
+        "documentation": {}
+    },
+    {
+        "label": "DashboardStat",
+        "kind": 6,
+        "importPath": "Bittrading.models",
+        "description": "Bittrading.models",
+        "peekOfCode": "class DashboardStat(models.Model):\n    user = models.OneToOneField(CustomerUser, on_delete=models.CASCADE, default=1)\n    balance = models.DecimalField(max_digits=12, decimal_places=2, default=0)\n    avaliable_balance = models.DecimalField(max_digits=12, decimal_places=2, default=0)\n    total_investments = models.DecimalField(max_digits=12, decimal_places=2, default=0)\n    total_deposits = models.DecimalField(max_digits=12, decimal_places=2, default=0)\n    total_withdrawals = models.DecimalField(max_digits=12, decimal_places=2, default=0)\n    total_referral = models.DecimalField(max_digits=12, decimal_places=2, default=0)\n    total_earning = models.DecimalField(max_digits=12, decimal_places=2, default=0)\n    updated_at = models.DateTimeField(auto_now=True)",
+        "detail": "Bittrading.models",
+        "documentation": {}
+    },
+    {
+        "label": "ActiveInvestmentSerializer",
+        "kind": 6,
+        "importPath": "Bittrading.serializers",
+        "description": "Bittrading.serializers",
+        "peekOfCode": "class ActiveInvestmentSerializer(serializers.ModelSerializer):\n    class Meta:\n        model = Investments\n        fields = [\"id\", \"plan\", \"amount\", \"roi\", \"start_date\", \"end_date\", \"status\"]\nclass DashboardSerializer(serializers.ModelSerializer):\n    active_investments = ActiveInvestmentSerializer(many=True, read_only=True)\n    class Meta:\n        model = DashboardStat\n        fields = [\n            \"balance\",",
+        "detail": "Bittrading.serializers",
+        "documentation": {}
+    },
+    {
+        "label": "DashboardSerializer",
+        "kind": 6,
+        "importPath": "Bittrading.serializers",
+        "description": "Bittrading.serializers",
+        "peekOfCode": "class DashboardSerializer(serializers.ModelSerializer):\n    active_investments = ActiveInvestmentSerializer(many=True, read_only=True)\n    class Meta:\n        model = DashboardStat\n        fields = [\n            \"balance\",\n            \"total_investments\",\n            \"total_deposits\",\n            \"total_withdrawals\",\n            \"total_referral_bonus\",",
+        "detail": "Bittrading.serializers",
+        "documentation": {}
+    },
+    {
+        "label": "TransactionLogSerializer",
+        "kind": 6,
+        "importPath": "Bittrading.serializers",
+        "description": "Bittrading.serializers",
+        "peekOfCode": "class TransactionLogSerializer(serializers.ModelSerializer):\n    transaction_type_display = serializers.CharField(\n        source=\"get_transaction_type_display\", read_only=True\n    )\n    status_display = serializers.CharField(\n        source=\"get_status_display\", read_only=True\n    )\n    class Meta:\n        model = TransactionLogs\n        fields = [",
+        "detail": "Bittrading.serializers",
+        "documentation": {}
+    },
+    {
+        "label": "InvestmentPlanSerializer",
+        "kind": 6,
+        "importPath": "Bittrading.serializers",
+        "description": "Bittrading.serializers",
+        "peekOfCode": "class InvestmentPlanSerializer(serializers.ModelSerializer):\n    class Meta:\n        model = InvestmentPlan\n        fields = ['id', 'name', 'roi', 'min_amount', 'max_amount', 'duration_days']\nclass InvestmentSerializer(serializers.ModelSerializer):\n    plan = serializers.PrimaryKeyRelatedField(queryset=InvestmentPlan.objects.all())\n    class Meta:\n        model = Investments\n        fields = ['id', 'plan', 'amount', 'roi', 'profit', 'start_date', 'end_date', 'status']\n        read_only_fields = ['profit', 'start_date', 'end_date', 'status']",
+        "detail": "Bittrading.serializers",
+        "documentation": {}
+    },
+    {
+        "label": "InvestmentSerializer",
+        "kind": 6,
+        "importPath": "Bittrading.serializers",
+        "description": "Bittrading.serializers",
+        "peekOfCode": "class InvestmentSerializer(serializers.ModelSerializer):\n    plan = serializers.PrimaryKeyRelatedField(queryset=InvestmentPlan.objects.all())\n    class Meta:\n        model = Investments\n        fields = ['id', 'plan', 'amount', 'roi', 'profit', 'start_date', 'end_date', 'status']\n        read_only_fields = ['profit', 'start_date', 'end_date', 'status']",
+        "detail": "Bittrading.serializers",
+        "documentation": {}
+    },
+    {
+        "label": "update_deposit_stat",
+        "kind": 2,
+        "importPath": "Bittrading.signals",
+        "description": "Bittrading.signals",
+        "peekOfCode": "def update_deposit_stat(sender, instance, **kwargs):\n    if instance.status == \"APPROVED\":\n        stat, created = DashboardStat.objects.get_or_create(user=instance.user)\n        total_deposits = Deposit.objects.filter(user=instance.user, status=\"APPROVED\").aggregate(models.Sum(\"amount\"))[\"amount__sum\"] or 0\n        stat.total_deposits = total_deposits\n        stat.balance = total_deposits - stat.total_withdrawals\n        stat.save()\n@receiver(post_save, sender=Withdrawal)\ndef update_withdrawal_stat(sender, instance, **kwargs):\n    if instance.status == \"APPROVED\":",
+        "detail": "Bittrading.signals",
+        "documentation": {}
+    },
+    {
+        "label": "update_withdrawal_stat",
+        "kind": 2,
+        "importPath": "Bittrading.signals",
+        "description": "Bittrading.signals",
+        "peekOfCode": "def update_withdrawal_stat(sender, instance, **kwargs):\n    if instance.status == \"APPROVED\":\n        stat, created = DashboardStat.objects.get_or_create(user=instance.user)\n        total_withdrawals = Withdrawal.objects.filter(user=instance.user, status=\"APPROVED\").aggregate(models.Sum(\"amount\"))[\"amount__sum\"] or 0\n        stat.total_withdrawals = total_withdrawals\n        stat.balance = stat.total_deposits - total_withdrawals\n        stat.save()\n@receiver(post_save, sender=Deposit)\n@receiver(post_save, sender=Withdrawal)\n@receiver(post_save, sender=Earning)",
+        "detail": "Bittrading.signals",
+        "documentation": {}
+    },
+    {
+        "label": "update_dashboard_stats",
+        "kind": 2,
+        "importPath": "Bittrading.signals",
+        "description": "Bittrading.signals",
+        "peekOfCode": "def update_dashboard_stats(sender, instance, **kwargs):\n    \"\"\"\n    Whenever a Deposit, Withdrawal, Earning, Investment, or Referral is saved,\n    automatically recalculate the user's dashboard stats.\n    \"\"\"\n    user = getattr(instance, \"user\", None) or getattr(instance, \"referrer\", None)\n    if user:\n        DashboardStat.update_user_stats(user)\n@receiver(post_save, sender=Withdrawal)\ndef update_withdrawal_log(sender, instance, **kwargs):",
+        "detail": "Bittrading.signals",
+        "documentation": {}
+    },
+    {
+        "label": "update_withdrawal_log",
+        "kind": 2,
+        "importPath": "Bittrading.signals",
+        "description": "Bittrading.signals",
+        "peekOfCode": "def update_withdrawal_log(sender, instance, **kwargs):\n    TransactionLogs.objects.filter(reference_id=instance.reference_id).update(status=instance.status)",
+        "detail": "Bittrading.signals",
+        "documentation": {}
+    },
+    {
+        "label": "urlpatterns",
+        "kind": 5,
+        "importPath": "Bittrading.urls",
+        "description": "Bittrading.urls",
+        "peekOfCode": "urlpatterns = [\n    path(\"api/signup/\", views.signup_view, name=\"signup\"),\n    path(\"api/login/\", views.CookieTokenObtainView.as_view(), name=\"login\"),\n    path(\"api/refresh/\", views.RefreshFromCookieView.as_view(), name=\"token_refresh\"),\n    path(\"api/verify/\", TokenVerifyView.as_view(), name=\"token_verify\"),\n    path(\"api/profile/\", views.profile_view, name=\"profile\"),\n    path(\"api/protected/\", views.ProtectedView.as_view(), name=\"protected\"),\n    path(\"api/dashboard-stats/\", views.DashboardView.as_view(), name=\"dashboard-stats\"),\n    path('api/plans/', views.InvestmentPlanListView.as_view(), name='plan-list'),\n    path('api/investments/', views.InvestmentCreateView.as_view(), name='investment-create'),",
+        "detail": "Bittrading.urls",
+        "documentation": {}
+    },
+    {
+        "label": "log_transaction",
+        "kind": 2,
+        "importPath": "Bittrading.utils",
+        "description": "Bittrading.utils",
+        "peekOfCode": "def log_transaction(user, transaction_type, amount, reference_id, status=\"APPROVED\"):\n    \"\"\"Create a new Transaction Log record\"\"\"\n    TransactionLogs.objects.create(\n        user=user,\n        transaction_type=transaction_type,\n        amount=amount,\n        reference_id=reference_id,\n        status=status,\n    )",
+        "detail": "Bittrading.utils",
+        "documentation": {}
+    },
+    {
+        "label": "ProtectedView",
+        "kind": 6,
+        "importPath": "Bittrading.views",
+        "description": "Bittrading.views",
+        "peekOfCode": "class ProtectedView(APIView):\n    permission_classes = [IsAuthenticated]\n    def get(self, request):\n        return Response({\"message\": f\"Hello, {request.user.username}!\"})\n# ✅ REFRESH TOKEN FROM COOKIE\nclass RefreshFromCookieView(APIView):\n    def post(self, request):\n        refresh_token = request.COOKIES.get(\"refresh_token\")\n        if not refresh_token:\n            return Response({\"detail\": \"No refresh token found\"}, status=401)",
+        "detail": "Bittrading.views",
+        "documentation": {}
+    },
+    {
+        "label": "RefreshFromCookieView",
+        "kind": 6,
+        "importPath": "Bittrading.views",
+        "description": "Bittrading.views",
+        "peekOfCode": "class RefreshFromCookieView(APIView):\n    def post(self, request):\n        refresh_token = request.COOKIES.get(\"refresh_token\")\n        if not refresh_token:\n            return Response({\"detail\": \"No refresh token found\"}, status=401)\n        try:\n            token = RefreshToken(refresh_token)\n            access_token = str(token.access_token)\n            response = Response({\"access\": access_token}, status=200)\n            # Optional: Rotate refresh tokens",
+        "detail": "Bittrading.views",
+        "documentation": {}
+    },
+    {
+        "label": "CookieTokenObtainView",
+        "kind": 6,
+        "importPath": "Bittrading.views",
+        "description": "Bittrading.views",
+        "peekOfCode": "class CookieTokenObtainView(APIView):\n    def post(self, request):\n        email = request.data.get(\"email\")\n        password = request.data.get(\"password\")\n        if not email or not password:\n            return Response({\"detail\": \"Email and password required\"}, status=400)\n        try:\n            user = User.objects.get(email=email)\n        except User.DoesNotExist:\n            return Response({\"detail\": \"Invalid email or password\"}, status=400)",
+        "detail": "Bittrading.views",
+        "documentation": {}
+    },
+    {
+        "label": "InvestmentPlanListView",
+        "kind": 6,
+        "importPath": "Bittrading.views",
+        "description": "Bittrading.views",
+        "peekOfCode": "class InvestmentPlanListView(generics.ListAPIView):\n    queryset = InvestmentPlan.objects.all()\n    serializer_class = InvestmentPlanSerializer\n    permission_classes = [IsAuthenticated]\nclass InvestmentCreateView(generics.CreateAPIView):\n    queryset = Investments.objects.all()\n    serializer_class = InvestmentSerializer\n    permission_classes = [IsAuthenticated]\n    def perform_create(self, serializer):\n        user = self.request.user",
+        "detail": "Bittrading.views",
+        "documentation": {}
+    },
+    {
+        "label": "InvestmentCreateView",
+        "kind": 6,
+        "importPath": "Bittrading.views",
+        "description": "Bittrading.views",
+        "peekOfCode": "class InvestmentCreateView(generics.CreateAPIView):\n    queryset = Investments.objects.all()\n    serializer_class = InvestmentSerializer\n    permission_classes = [IsAuthenticated]\n    def perform_create(self, serializer):\n        user = self.request.user\n        investment = serializer.save(user=user)\n        ref_id = f\"INV-{uuid.uuid4().hex[:8].upper()}\"\n        log_transaction(user, \"INVESTMENT\", investment.amount, ref_id, status=\"APPROVED\")\nclass DashboardView(APIView):",
+        "detail": "Bittrading.views",
+        "documentation": {}
+    },
+    {
+        "label": "DashboardView",
+        "kind": 6,
+        "importPath": "Bittrading.views",
+        "description": "Bittrading.views",
+        "peekOfCode": "class DashboardView(APIView):\n    permission_classes = [IsAuthenticated]\n    def get(self, request):\n        user = request.user\n        # ✅ Always recalculate stats for latest data\n        DashboardStat.update_user_stats(user)\n        stat = DashboardStat.objects.get(user=user)\n        # 💼 Active investments\n        active_investments = Investments.objects.filter(\n            user=user, status=\"ACTIVE\", end_date__gt=timezone.now()",
+        "detail": "Bittrading.views",
+        "documentation": {}
+    },
+    {
+        "label": "ReferralEarningsView",
+        "kind": 6,
+        "importPath": "Bittrading.views",
+        "description": "Bittrading.views",
+        "peekOfCode": "class ReferralEarningsView(APIView):\n    permission_classes = [IsAuthenticated]\n    def post(self, request):\n        user = request.user\n        ref_bonus = Decimal(request.data.get(\"bonus\", \"0\"))\n        stat = DashboardStat.objects.get(user=user)\n        stat.total_referral += ref_bonus\n        stat.save()\n        ref_id = f\"REF-{uuid.uuid4().hex[:8].upper()}\"\n        log_transaction(user, \"REFERRAL\", ref_bonus, ref_id, status=\"APPROVED\")",
+        "detail": "Bittrading.views",
+        "documentation": {}
+    },
+    {
+        "label": "home",
+        "kind": 2,
+        "importPath": "Bittrading.views",
+        "description": "Bittrading.views",
+        "peekOfCode": "def home(request):\n    data = {\n        \"Message\": \"server is runing successfully \",\n        \"Start time\": datetime.now().strftime(\"%c\"),\n        \"status\": 200\n    }\n    return JsonResponse(data)\n# ✅ PROTECTED VIEW\nclass ProtectedView(APIView):\n    permission_classes = [IsAuthenticated]",
+        "detail": "Bittrading.views",
+        "documentation": {}
+    },
+    {
+        "label": "signup_view",
+        "kind": 2,
+        "importPath": "Bittrading.views",
+        "description": "Bittrading.views",
+        "peekOfCode": "def signup_view(request):\n    data = request.data\n    firstname = data.get(\"firstname\")\n    lastname = data.get(\"lastname\")\n    username = data.get(\"username\")\n    email = data.get(\"email\")\n    password = data.get(\"password\")\n    phone = data.get(\"phone\")\n    if not username or not email or not password:\n        return Response(",
+        "detail": "Bittrading.views",
+        "documentation": {}
+    },
+    {
+        "label": "profile_view",
+        "kind": 2,
+        "importPath": "Bittrading.views",
+        "description": "Bittrading.views",
+        "peekOfCode": "def profile_view(request):\n    user = request.user\n    data = {\n        \"firstname\": user.first_name,\n        \"lastname\": user.last_name,\n        \"username\": user.username,\n        \"email\": user.email,\n        \"phone\": getattr(user, \"phone\", None),\n    }\n    return Response(data)",
+        "detail": "Bittrading.views",
+        "documentation": {}
+    },
+    {
+        "label": "get_dashboard_data",
+        "kind": 2,
+        "importPath": "Bittrading.views",
+        "description": "Bittrading.views",
+        "peekOfCode": "def get_dashboard_data(user):\n    \"\"\"\n    Returns monthly ROI earnings and total earnings.\n    \"\"\"\n    active_investments = Investments.objects.filter(user=user, status=\"ACTIVE\")\n    # 🔹 Calculate ROI profit per month\n    earnings_by_month = (\n        active_investments\n        .annotate(\n            month=TruncMonth(\"start_date\"),",
+        "detail": "Bittrading.views",
+        "documentation": {}
+    },
+    {
+        "label": "create_withdrawal",
+        "kind": 2,
+        "importPath": "Bittrading.views",
+        "description": "Bittrading.views",
+        "peekOfCode": "def create_withdrawal(request):\n    user = request.user\n    amount = Decimal(request.data.get(\"amount\", \"0\"))\n    wallet_address = request.data.get(\"wallet_address\", \"\")\n    method = request.data.get(\"method\", \"Bitcoin\")\n    if amount <= 0:\n        return Response({\"message\": \"Invalid amount.\"}, status=400)\n    if not wallet_address:\n        return Response({\"message\": \"Wallet address required.\"}, status=400)\n    # 🔹 Get user's dashboard stats",
+        "detail": "Bittrading.views",
+        "documentation": {}
+    },
+    {
+        "label": "create_deposit",
+        "kind": 2,
+        "importPath": "Bittrading.views",
+        "description": "Bittrading.views",
+        "peekOfCode": "def create_deposit(request):\n    user = request.user\n    amount = Decimal(request.data.get(\"amount\", \"0\"))\n    ref_id = f\"DEP-{uuid.uuid4().hex[:8].upper()}\"\n    deposit = Deposit.objects.create(user=user, amount=amount, reference=ref_id)\n    # Log the deposit\n    log_transaction(user, \"DEPOSIT\", amount, ref_id, status=deposit.status)\n    return Response({\"message\": \"Deposit successful\", \"reference_id\": ref_id})\n@api_view([\"GET\"])\n@permission_classes([IsAuthenticated])",
+        "detail": "Bittrading.views",
+        "documentation": {}
+    },
+    {
+        "label": "user_transactions",
+        "kind": 2,
+        "importPath": "Bittrading.views",
+        "description": "Bittrading.views",
+        "peekOfCode": "def user_transactions(request):\n    user = request.user\n    transactions = TransactionLogs.objects.filter(user=user).order_by(\"-created_at\")\n    serializer = TransactionLogSerializer(transactions, many=True)\n    return Response(serializer.data)",
+        "detail": "Bittrading.views",
+        "documentation": {}
+    },
+    {
+        "label": "User",
+        "kind": 5,
+        "importPath": "Bittrading.views",
+        "description": "Bittrading.views",
+        "peekOfCode": "User = get_user_model()\ndef home(request):\n    data = {\n        \"Message\": \"server is runing successfully \",\n        \"Start time\": datetime.now().strftime(\"%c\"),\n        \"status\": 200\n    }\n    return JsonResponse(data)\n# ✅ PROTECTED VIEW\nclass ProtectedView(APIView):",
+        "detail": "Bittrading.views",
+        "documentation": {}
+    },
+    {
+        "label": "application",
+        "kind": 5,
+        "importPath": "Bit_master.asgi",
+        "description": "Bit_master.asgi",
+        "peekOfCode": "application = get_asgi_application()",
+        "detail": "Bit_master.asgi",
+        "documentation": {}
+    },
+    {
+        "label": "BASE_DIR",
+        "kind": 5,
+        "importPath": "Bit_master.settings",
+        "description": "Bit_master.settings",
+        "peekOfCode": "BASE_DIR = Path(__file__).resolve().parent.parent\n# Quick-start development settings - unsuitable for production\n# See https://docs.djangoproject.com/en/5.2/howto/deployment/checklist/\n# SECURITY WARNING: keep the secret key used in production secret!\nSECRET_KEY = \"BqPBIkLQYuyTRYV5EtNjWnxgFNXHUg1LtjAc+Qgg+WY=\"\n# SECURITY WARNING: don't run with debug turned on in production!\nDEBUG = True\nALLOWED_HOSTS = [\"localhost\", \"127.0.0.1\"]\nCORS_ALLOWED_ORIGINS = [\n    \"http://localhost:3000\",",
+        "detail": "Bit_master.settings",
+        "documentation": {}
+    },
+    {
+        "label": "SECRET_KEY",
+        "kind": 5,
+        "importPath": "Bit_master.settings",
+        "description": "Bit_master.settings",
+        "peekOfCode": "SECRET_KEY = \"BqPBIkLQYuyTRYV5EtNjWnxgFNXHUg1LtjAc+Qgg+WY=\"\n# SECURITY WARNING: don't run with debug turned on in production!\nDEBUG = True\nALLOWED_HOSTS = [\"localhost\", \"127.0.0.1\"]\nCORS_ALLOWED_ORIGINS = [\n    \"http://localhost:3000\",\n    \"http://127.0.0.1:3000\",\n]\nCSRF_TRUSTED_ORIGINS = [\n    \"http://localhost:3000\",",
+        "detail": "Bit_master.settings",
+        "documentation": {}
+    },
+    {
+        "label": "DEBUG",
+        "kind": 5,
+        "importPath": "Bit_master.settings",
+        "description": "Bit_master.settings",
+        "peekOfCode": "DEBUG = True\nALLOWED_HOSTS = [\"localhost\", \"127.0.0.1\"]\nCORS_ALLOWED_ORIGINS = [\n    \"http://localhost:3000\",\n    \"http://127.0.0.1:3000\",\n]\nCSRF_TRUSTED_ORIGINS = [\n    \"http://localhost:3000\",\n    \"http://127.0.0.1:3000\",\n]",
+        "detail": "Bit_master.settings",
+        "documentation": {}
+    },
+    {
+        "label": "ALLOWED_HOSTS",
+        "kind": 5,
+        "importPath": "Bit_master.settings",
+        "description": "Bit_master.settings",
+        "peekOfCode": "ALLOWED_HOSTS = [\"localhost\", \"127.0.0.1\"]\nCORS_ALLOWED_ORIGINS = [\n    \"http://localhost:3000\",\n    \"http://127.0.0.1:3000\",\n]\nCSRF_TRUSTED_ORIGINS = [\n    \"http://localhost:3000\",\n    \"http://127.0.0.1:3000\",\n]\nCORS_ALLOW_CREDENTIALS = True",
+        "detail": "Bit_master.settings",
+        "documentation": {}
+    },
+    {
+        "label": "CORS_ALLOWED_ORIGINS",
+        "kind": 5,
+        "importPath": "Bit_master.settings",
+        "description": "Bit_master.settings",
+        "peekOfCode": "CORS_ALLOWED_ORIGINS = [\n    \"http://localhost:3000\",\n    \"http://127.0.0.1:3000\",\n]\nCSRF_TRUSTED_ORIGINS = [\n    \"http://localhost:3000\",\n    \"http://127.0.0.1:3000\",\n]\nCORS_ALLOW_CREDENTIALS = True\n# Application definition",
+        "detail": "Bit_master.settings",
+        "documentation": {}
+    },
+    {
+        "label": "CSRF_TRUSTED_ORIGINS",
+        "kind": 5,
+        "importPath": "Bit_master.settings",
+        "description": "Bit_master.settings",
+        "peekOfCode": "CSRF_TRUSTED_ORIGINS = [\n    \"http://localhost:3000\",\n    \"http://127.0.0.1:3000\",\n]\nCORS_ALLOW_CREDENTIALS = True\n# Application definition\nINSTALLED_APPS = [\n    \"django.contrib.admin\",\n    \"django.contrib.auth\",\n    \"django.contrib.contenttypes\",",
+        "detail": "Bit_master.settings",
+        "documentation": {}
+    },
+    {
+        "label": "CORS_ALLOW_CREDENTIALS",
+        "kind": 5,
+        "importPath": "Bit_master.settings",
+        "description": "Bit_master.settings",
+        "peekOfCode": "CORS_ALLOW_CREDENTIALS = True\n# Application definition\nINSTALLED_APPS = [\n    \"django.contrib.admin\",\n    \"django.contrib.auth\",\n    \"django.contrib.contenttypes\",\n    \"django.contrib.sessions\",\n    \"django.contrib.messages\",\n    \"django.contrib.staticfiles\",\n    \"corsheaders\",",
+        "detail": "Bit_master.settings",
+        "documentation": {}
+    },
+    {
+        "label": "INSTALLED_APPS",
+        "kind": 5,
+        "importPath": "Bit_master.settings",
+        "description": "Bit_master.settings",
+        "peekOfCode": "INSTALLED_APPS = [\n    \"django.contrib.admin\",\n    \"django.contrib.auth\",\n    \"django.contrib.contenttypes\",\n    \"django.contrib.sessions\",\n    \"django.contrib.messages\",\n    \"django.contrib.staticfiles\",\n    \"corsheaders\",\n    \"Bittrading\",\n    \"rest_framework\",",
+        "detail": "Bit_master.settings",
+        "documentation": {}
+    },
+    {
+        "label": "MIDDLEWARE",
+        "kind": 5,
+        "importPath": "Bit_master.settings",
+        "description": "Bit_master.settings",
+        "peekOfCode": "MIDDLEWARE = [\n    \"corsheaders.middleware.CorsMiddleware\",\n    \"django.middleware.security.SecurityMiddleware\",\n    \"django.contrib.sessions.middleware.SessionMiddleware\",\n    \"django.middleware.common.CommonMiddleware\",\n    \"django.middleware.csrf.CsrfViewMiddleware\",\n    \"django.contrib.auth.middleware.AuthenticationMiddleware\",\n    \"django.contrib.messages.middleware.MessageMiddleware\",\n    \"django.middleware.clickjacking.XFrameOptionsMiddleware\",\n]",
+        "detail": "Bit_master.settings",
+        "documentation": {}
+    },
+    {
+        "label": "ROOT_URLCONF",
+        "kind": 5,
+        "importPath": "Bit_master.settings",
+        "description": "Bit_master.settings",
+        "peekOfCode": "ROOT_URLCONF = \"Bit_master.urls\"\nTEMPLATES = [\n    {\n        \"BACKEND\": \"django.template.backends.django.DjangoTemplates\",\n        \"DIRS\": [],\n        \"APP_DIRS\": True,\n        \"OPTIONS\": {\n            \"context_processors\": [\n                \"django.template.context_processors.request\",\n                \"django.contrib.auth.context_processors.auth\",",
+        "detail": "Bit_master.settings",
+        "documentation": {}
+    },
+    {
+        "label": "TEMPLATES",
+        "kind": 5,
+        "importPath": "Bit_master.settings",
+        "description": "Bit_master.settings",
+        "peekOfCode": "TEMPLATES = [\n    {\n        \"BACKEND\": \"django.template.backends.django.DjangoTemplates\",\n        \"DIRS\": [],\n        \"APP_DIRS\": True,\n        \"OPTIONS\": {\n            \"context_processors\": [\n                \"django.template.context_processors.request\",\n                \"django.contrib.auth.context_processors.auth\",\n                \"django.contrib.messages.context_processors.messages\",",
+        "detail": "Bit_master.settings",
+        "documentation": {}
+    },
+    {
+        "label": "WSGI_APPLICATION",
+        "kind": 5,
+        "importPath": "Bit_master.settings",
+        "description": "Bit_master.settings",
+        "peekOfCode": "WSGI_APPLICATION = \"Bit_master.wsgi.application\"\n# Database\n# https://docs.djangoproject.com/en/5.2/ref/settings/#databases\nDATABASES = {\n    \"default\": {\n        \"ENGINE\": \"django.db.backends.sqlite3\",\n        \"NAME\": BASE_DIR / \"db.sqlite3\",\n    }\n}\n# Password validation",
+        "detail": "Bit_master.settings",
+        "documentation": {}
+    },
+    {
+        "label": "DATABASES",
+        "kind": 5,
+        "importPath": "Bit_master.settings",
+        "description": "Bit_master.settings",
+        "peekOfCode": "DATABASES = {\n    \"default\": {\n        \"ENGINE\": \"django.db.backends.sqlite3\",\n        \"NAME\": BASE_DIR / \"db.sqlite3\",\n    }\n}\n# Password validation\n# https://docs.djangoproject.com/en/5.2/ref/settings/#auth-password-validators\nAUTH_PASSWORD_VALIDATORS = [\n    {",
+        "detail": "Bit_master.settings",
+        "documentation": {}
+    },
+    {
+        "label": "AUTH_PASSWORD_VALIDATORS",
+        "kind": 5,
+        "importPath": "Bit_master.settings",
+        "description": "Bit_master.settings",
+        "peekOfCode": "AUTH_PASSWORD_VALIDATORS = [\n    {\n        \"NAME\": \"django.contrib.auth.password_validation.UserAttributeSimilarityValidator\",\n    },\n    {\n        \"NAME\": \"django.contrib.auth.password_validation.MinimumLengthValidator\",\n    },\n    {\n        \"NAME\": \"django.contrib.auth.password_validation.CommonPasswordValidator\",\n    },",
+        "detail": "Bit_master.settings",
+        "documentation": {}
+    },
+    {
+        "label": "LANGUAGE_CODE",
+        "kind": 5,
+        "importPath": "Bit_master.settings",
+        "description": "Bit_master.settings",
+        "peekOfCode": "LANGUAGE_CODE = \"en-us\"\nTIME_ZONE = \"UTC\"\nUSE_I18N = True\nUSE_TZ = True\n# Static files (CSS, JavaScript, Images)\n# https://docs.djangoproject.com/en/5.2/howto/static-files/\nSTATIC_URL = \"/static/\"\n# Default primary key field type\n# https://docs.djangoproject.com/en/5.2/ref/settings/#default-auto-field\nDEFAULT_AUTO_FIELD = \"django.db.models.BigAutoField\"",
+        "detail": "Bit_master.settings",
+        "documentation": {}
+    },
+    {
+        "label": "TIME_ZONE",
+        "kind": 5,
+        "importPath": "Bit_master.settings",
+        "description": "Bit_master.settings",
+        "peekOfCode": "TIME_ZONE = \"UTC\"\nUSE_I18N = True\nUSE_TZ = True\n# Static files (CSS, JavaScript, Images)\n# https://docs.djangoproject.com/en/5.2/howto/static-files/\nSTATIC_URL = \"/static/\"\n# Default primary key field type\n# https://docs.djangoproject.com/en/5.2/ref/settings/#default-auto-field\nDEFAULT_AUTO_FIELD = \"django.db.models.BigAutoField\"\nREST_FRAMEWORK = {",
+        "detail": "Bit_master.settings",
+        "documentation": {}
+    },
+    {
+        "label": "USE_I18N",
+        "kind": 5,
+        "importPath": "Bit_master.settings",
+        "description": "Bit_master.settings",
+        "peekOfCode": "USE_I18N = True\nUSE_TZ = True\n# Static files (CSS, JavaScript, Images)\n# https://docs.djangoproject.com/en/5.2/howto/static-files/\nSTATIC_URL = \"/static/\"\n# Default primary key field type\n# https://docs.djangoproject.com/en/5.2/ref/settings/#default-auto-field\nDEFAULT_AUTO_FIELD = \"django.db.models.BigAutoField\"\nREST_FRAMEWORK = {\n    \"DEFAULT_AUTHENTICATION_CLASSES\": (",
+        "detail": "Bit_master.settings",
+        "documentation": {}
+    },
+    {
+        "label": "USE_TZ",
+        "kind": 5,
+        "importPath": "Bit_master.settings",
+        "description": "Bit_master.settings",
+        "peekOfCode": "USE_TZ = True\n# Static files (CSS, JavaScript, Images)\n# https://docs.djangoproject.com/en/5.2/howto/static-files/\nSTATIC_URL = \"/static/\"\n# Default primary key field type\n# https://docs.djangoproject.com/en/5.2/ref/settings/#default-auto-field\nDEFAULT_AUTO_FIELD = \"django.db.models.BigAutoField\"\nREST_FRAMEWORK = {\n    \"DEFAULT_AUTHENTICATION_CLASSES\": (\n        \"rest_framework_simplejwt.authentication.JWTAuthentication\",",
+        "detail": "Bit_master.settings",
+        "documentation": {}
+    },
+    {
+        "label": "STATIC_URL",
+        "kind": 5,
+        "importPath": "Bit_master.settings",
+        "description": "Bit_master.settings",
+        "peekOfCode": "STATIC_URL = \"/static/\"\n# Default primary key field type\n# https://docs.djangoproject.com/en/5.2/ref/settings/#default-auto-field\nDEFAULT_AUTO_FIELD = \"django.db.models.BigAutoField\"\nREST_FRAMEWORK = {\n    \"DEFAULT_AUTHENTICATION_CLASSES\": (\n        \"rest_framework_simplejwt.authentication.JWTAuthentication\",\n        \"rest_framework.authentication.SessionAuthentication\",\n    )\n}",
+        "detail": "Bit_master.settings",
+        "documentation": {}
+    },
+    {
+        "label": "DEFAULT_AUTO_FIELD",
+        "kind": 5,
+        "importPath": "Bit_master.settings",
+        "description": "Bit_master.settings",
+        "peekOfCode": "DEFAULT_AUTO_FIELD = \"django.db.models.BigAutoField\"\nREST_FRAMEWORK = {\n    \"DEFAULT_AUTHENTICATION_CLASSES\": (\n        \"rest_framework_simplejwt.authentication.JWTAuthentication\",\n        \"rest_framework.authentication.SessionAuthentication\",\n    )\n}\nAUTH_USER_MODEL = \"Bittrading.CustomerUser\"\nSIMPLE_JWT = {\n    \"ACCESS_TOKEN_LIFETIME\": timedelta(minutes=6),",
+        "detail": "Bit_master.settings",
+        "documentation": {}
+    },
+    {
+        "label": "REST_FRAMEWORK",
+        "kind": 5,
+        "importPath": "Bit_master.settings",
+        "description": "Bit_master.settings",
+        "peekOfCode": "REST_FRAMEWORK = {\n    \"DEFAULT_AUTHENTICATION_CLASSES\": (\n        \"rest_framework_simplejwt.authentication.JWTAuthentication\",\n        \"rest_framework.authentication.SessionAuthentication\",\n    )\n}\nAUTH_USER_MODEL = \"Bittrading.CustomerUser\"\nSIMPLE_JWT = {\n    \"ACCESS_TOKEN_LIFETIME\": timedelta(minutes=6),\n    \"REFRESH_TOKEN_LIFETIME\": timedelta(days=2),",
+        "detail": "Bit_master.settings",
+        "documentation": {}
+    },
+    {
+        "label": "AUTH_USER_MODEL",
+        "kind": 5,
+        "importPath": "Bit_master.settings",
+        "description": "Bit_master.settings",
+        "peekOfCode": "AUTH_USER_MODEL = \"Bittrading.CustomerUser\"\nSIMPLE_JWT = {\n    \"ACCESS_TOKEN_LIFETIME\": timedelta(minutes=6),\n    \"REFRESH_TOKEN_LIFETIME\": timedelta(days=2),\n    \"ROTATE_REFRESH_TOKENS\": True,\n    \"BLACKLIST_AFTER_ROTATION\": True,\n    \"AUTH_HEADER_TYPES\": (\"Bearer\"),\n}",
+        "detail": "Bit_master.settings",
+        "documentation": {}
+    },
+    {
+        "label": "SIMPLE_JWT",
+        "kind": 5,
+        "importPath": "Bit_master.settings",
+        "description": "Bit_master.settings",
+        "peekOfCode": "SIMPLE_JWT = {\n    \"ACCESS_TOKEN_LIFETIME\": timedelta(minutes=6),\n    \"REFRESH_TOKEN_LIFETIME\": timedelta(days=2),\n    \"ROTATE_REFRESH_TOKENS\": True,\n    \"BLACKLIST_AFTER_ROTATION\": True,\n    \"AUTH_HEADER_TYPES\": (\"Bearer\"),\n}",
+        "detail": "Bit_master.settings",
+        "documentation": {}
+    },
+    {
+        "label": "urlpatterns",
+        "kind": 5,
+        "importPath": "Bit_master.urls",
+        "description": "Bit_master.urls",
+        "peekOfCode": "urlpatterns = [\n    path(\"admin/\", admin.site.urls),\n    path(\"\", include(\"Bittrading.urls\"))\n]",
+        "detail": "Bit_master.urls",
+        "documentation": {}
+    },
+    {
+        "label": "application",
+        "kind": 5,
+        "importPath": "Bit_master.wsgi",
+        "description": "Bit_master.wsgi",
+        "peekOfCode": "application = get_wsgi_application()",
+        "detail": "Bit_master.wsgi",
+        "documentation": {}
+    },
+    {
+        "label": "main",
+        "kind": 2,
+        "importPath": "manage",
+        "description": "manage",
+        "peekOfCode": "def main():\n    \"\"\"Run administrative tasks.\"\"\"\n    os.environ.setdefault('DJANGO_SETTINGS_MODULE', 'Bit_master.settings')\n    try:\n        from django.core.management import execute_from_command_line\n    except ImportError as exc:\n        raise ImportError(\n            \"Couldn't import Django. Are you sure it's installed and \"\n            \"available on your PYTHONPATH environment variable? Did you \"\n            \"forget to activate a virtual environment?\"",
+        "detail": "manage",
+        "documentation": {}
+    }
+]
